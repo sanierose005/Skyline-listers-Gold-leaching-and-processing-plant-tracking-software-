@@ -1,0 +1,12 @@
+{
+  "name": "skyline-data-intelligence-pro-netlify",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "echo \"Static Netlify site; no build step required\""
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}

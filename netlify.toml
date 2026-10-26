@@ -1,0 +1,14 @@
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+# Netlify background functions run asynchronously and return HTTP 202 to the caller.
+[functions."process-job-background"]
+  timeout = 900
+
+# Runs daily; deletes analysis requests, jobs and reports older than DATA_RETENTION_DAYS.
+[functions."retention-cleanup-background"]
+  schedule = "0 3 * * *"
